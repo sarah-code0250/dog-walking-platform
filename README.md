@@ -52,3 +52,24 @@ Python program that allows you to create dog profiles, save them to a list, and 
 - for loops
 - Dictionary key access
 - f-strings
+
+
+### Exercise 3: Dog Registration Validation
+
+**Technologies**
+
+Python developed in Visual Studio Code
+
+**Description**
+
+Python program that validates dog registration information based on the types of values ​​allowed
+
+**Python concepts implemented**
+
+- Functions and parameters
+- Dictionaries and lists
+- return
+- Conditionals
+- Type validation
+- Range validation
+- Handling invalid inputs
