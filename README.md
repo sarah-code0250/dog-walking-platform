@@ -73,3 +73,23 @@ Python program that validates dog registration information based on the types of
 - Type validation
 - Range validation
 - Handling invalid inputs
+
+
+### Exercise 4: Dog Registration Error Handling
+
+**Technologies**
+
+Python developed in Visual Studio Code
+
+**Description**
+
+Python program that uses `while True` to create an indefinite loop for handling errors during dog registration.
+
+**Python concepts implemented**
+
+- try y except.
+- ValueError.
+- while True.
+- break.
+- Validación de entradas.
+- Conversión de tipos de datos.
